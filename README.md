@@ -13,6 +13,6 @@ This project uses [Ornithe](https://ornithemc.net/) and its wonderful set of map
 *Whilst I do have a basic understanding of programming, this is way above what I'm capable of, I'll try my best to get issues fixed accordingly.*
 
 
-## Related projects
+## The projects
 
 [PCMP](https://github.com/Xinnomel/PCMP) · [ClassicMP](https://github.com/Xinnomel/ClassicMP) · [STMP](https://github.com/Xinnomel/STMP) · [IndevMP](https://github.com/Xinnomel/IndevMP) · [InfdevMP](https://github.com/Xinnomel/InfdevMP) · [AlphaMP](https://github.com/Xinnomel/AlphaMP) 
