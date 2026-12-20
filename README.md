@@ -7,9 +7,10 @@ The goal is to be pretty accurate to Vanilla where I can, along with having a co
 
 In [PCMP](https://github.com/Xinnomel/PCMP), [ClassicMP](https://github.com/Xinnomel/ClassicMP), [STMP](https://github.com/Xinnomel/STMP) and [IndevMP](https://github.com/Xinnomel/IndevMP), you are able to run /world to view the extra worlds that your server host has running. You can switch between them by running /world [world], in a dimension like fashion. If you bring your worlds folder to an [InfdevMP](https://github.com/Xinnomel/InfdevMP) or [AlphaMP](https://github.com/Xinnomel/AlphaMP) server, it will tile the finite worlds together in an infinite world.
 
+This project uses [Ornithe](https://ornithemc.net/) and its wonderful set of mappings! Thanks guys!
 
 ## THIS PROJECT IS ENTIRELY VIBECODED!
-*Whilst I do have a basic understanding of programming, this is way above what I'm capable of, I'll try my best to get issues fixed accordingly*
+*Whilst I do have a basic understanding of programming, this is way above what I'm capable of, I'll try my best to get issues fixed accordingly.*
 
 
 ## Related projects
