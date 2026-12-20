@@ -1,7 +1,7 @@
-# RestoredMP
+# GoldenAgeMP
 Multiplayer for Minecraft rd-131122 - a1.2.6*
 
-RestoredMP is a collection of 6 (pretty much 5) projects between all of the eras of Minecraft's earliest. Most of these are a pretty heavy WIP, especially versions using the AlphaSave save format, they kinda suck, but they are usable. If you experience crashes on the server or the client, please create an issue in the related repo.
+GoldenAgeMP is a collection of 6 (pretty much 5) projects between all of the eras of Minecraft's earliest. Most of these are a pretty heavy WIP, especially versions using the AlphaSave save format, they kinda suck, but they are usable. If you experience crashes on the server or the client, please create an issue in the related repo.
 
 The goal is to be pretty accurate to Vanilla where I can, along with having a couple of extra features.
 
@@ -9,7 +9,7 @@ In [PCMP](https://github.com/Xinnomel/PCMP), [ClassicMP](https://github.com/Xinn
 
 This project uses [Ornithe](https://ornithemc.net/) and its wonderful set of mappings! Thanks guys!
 
-## THIS PROJECT IS ENTIRELY VIBECODED!
+# THIS PROJECT IS ENTIRELY VIBECODED!
 *Whilst I do have a basic understanding of programming, this is way above what I'm capable of, I'll try my best to get issues fixed accordingly.*
 
 
